@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova</string>
+    <string name="service_desc">Permite a tu compañera leer la pantalla y tocar, escribir y desplazarse solo cuando tú se lo pides. Nunca actúa en apps de banca o pagos ni en la pantalla de bloqueo.</string>
+</resources>
